@@ -1,4 +1,6 @@
 package assig3_3;
+import assig3_1.Account;
+import assig3_1.Transaction;
 
 public class Main2 {
     public static void main(String[] args) {
