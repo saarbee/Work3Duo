@@ -17,11 +17,11 @@ public class GamePlay {
     public int flipCoin(){
         while(!coin_available_){
             try {
-                System.out.println(Thread.getName() + "is waiting for coin");
+                System.out.println(Thread.currentThread().getName() + "is waiting for coin");
                 Thread.sleep(10);
             } catch (InterruptedException e) {
 
-                System.out.println(Thread.getName() + "is flipping coin");
+               System.out.println(Thread.currentThread().getName() + "is flipping coin");
                 coin_available_ = false;
                 rounds_counter_++;
                 Random rand = new Random();

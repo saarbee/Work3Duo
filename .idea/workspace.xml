@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="fa73466c-1b5b-4509-af7f-4a4d47eb5fa2" name="Changes" comment="Start of project">
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/src/assig3_1/Account.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/src/assig3_1/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/src/assig3_1/Transaction.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/src/assig3_2/GamePlay.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/src/assig3_3/CucumbersThread.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/src/assig3_3/Main2.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/src/assig3_3/OnionThread.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/src/assig3_3/SlicerMachine.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/src/assig3_3/SlicerThread.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/src/assig3_3/TomatoesThread.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/src/work3.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Work3Duo/Account.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Work3Duo/Main2.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Work3Duo/Transaction.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Work3Duo/assig3_3/CucumbersThread.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Work3Duo/assig3_3/Main.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Work3Duo/assig3_3/OnionThread.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Work3Duo/assig3_3/SlicerMachine.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Work3Duo/assig3_3/SlicerThread.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Work3Duo/assig3_3/TomatoesThread.class" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;saarbee&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/saarbee/Work3Duo.git&quot;,
+    &quot;accountId&quot;: &quot;88d0558c-bf9f-48a2-8b4e-d5b8b59938ac&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3
+}</component>
+  <component name="ProjectId" id="3Nh1U5zfAlSkgKCU0MsPBYkCVDr" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="autoscrollFromSource" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Main2.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SecondMain.executor&quot;: &quot;Run&quot;,
+    &quot;Application.assig3_3.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Application.assig3_3.Main2.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Saar\IdeaProjects\Work3Duo\.idea\src" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Application.Main">
+    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="assig3_1.Main" />
+      <module name="Work3Duo" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="assig3_1.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Main2" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Main2" />
+      <module name="Work3Duo" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SecondMain" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="SecondMain" />
+      <module name="Work3Duo" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.Main" />
+        <item itemvalue="Application.Main2" />
+        <item itemvalue="Application.SecondMain" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="fa73466c-1b5b-4509-af7f-4a4d47eb5fa2" name="Changes" comment="" />
+      <created>1797684497783</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797684497783</updated>
+    </task>
+    <task id="LOCAL‎-00001" summary="Start of project">
+      <option name="closed" value="true" />
+      <created>1798195325384</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL‎-00001" />
+      <option name="project" value="LOCAL‎" />
+      <updated>1798195325384</updated>
+    </task>
+    <task id="LOCAL‎-00002" summary="Start of project">
+      <option name="closed" value="true" />
+      <created>1798630335675</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL‎-00002" />
+      <option name="project" value="LOCAL‎" />
+      <updated>1798630335675</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
+    <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Start of project" />
+    <option name="LAST_COMMIT_MESSAGE" value="Start of project" />
+  </component>
+</project>
