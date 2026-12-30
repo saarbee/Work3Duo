@@ -1,0 +1,34 @@
+
+יוצרים מערך של שני אובייקטים מסוג B             1
+אובייקיט B מדיפס קודם את החלק שלו ב A         2
+ניצור אובייקט מסוג B                            3
+כאן נוצרת זליגה בזכרון, דורכים על arr2           4
+אנחנו מוחקים אובייקט B דרך מצביע A.             5
+יוצרים אובייקט B דרך פוינטר A                  6
+מפעילים f2  שהיא וירוטאלית ולכן משתמשים בפונקציה של B      7
+נוצר MEMORY LEAK כי מאתחילם מצביע חדש של arr2
+נוצר גם כאן memory leak כי מפעילים את הפונקציה של B והיא מקצה מחדש את arr1 בלי למחוק אותו          8
+בסוף הקוד המערך נסגר ומתבצע ה Destructor של המחלקה
+בסדר הפוך מהיצרה קודם a[1] ואז a[0]
+
+
+constructor A                 1
+constructorr B                1
+constructor A                 2
+constructorr B                2
+
+constructor A                 3
+constructorr B                3
+f1 A                          4
+dtor B                        5
+dtor A                        5
+
+constructor A                6
+constructorr B               6
+f2 B                         7
+f1 B                         8
+
+destory B              9
+destory A              9
+destory B              9
+destory A              9
