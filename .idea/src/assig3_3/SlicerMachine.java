@@ -6,41 +6,73 @@ public class SlicerMachine {
 	int numOfTomatoes = 0;
 	int numOfOnions = 0;
 	int numOfPreparedSalads = 0;
+	int numOfSaladsToPrepare;
 	
 	final int cucumbersNeededForOneSalad = 5;
 	final int tomatoesNeededForOneSalad = 3;
 	final int onionsNeededForOneSalad = 1;
+
+	public SlicerMachine(int numOfSaladsToPrepare) {
+		this.numOfSaladsToPrepare = numOfSaladsToPrepare;
+	}
+
+	synchronized boolean isDone() {
+		return numOfPreparedSalads >= numOfSaladsToPrepare;
+	}
 	
 	// add one cucumber into the slicer chamber
-	void addOneCucumber() {
-		if (numOfCucumbers < cucumbersNeededForOneSalad) {
-			System.out.println("adding one cucumber to the machine");
-			numOfCucumbers++;
+	synchronized void addOneCucumber() throws InterruptedException {
+		while (numOfCucumbers >= cucumbersNeededForOneSalad && !isDone()) {
+			wait();
 		}
+		if (isDone()) {
+			return;
+		}
+		System.out.println("adding one cucumber to the machine");
+		numOfCucumbers++;
+		notifyAll();
 	}
 
 	// add one onion into the slicer chamber
-	void addOneOnion() {
-		if (numOfOnions < onionsNeededForOneSalad) {
-			System.out.println("adding one onion to the machine");
-			numOfOnions++;
+	synchronized void addOneonion() throws InterruptedException {
+		while (numOfOnions >= onionsNeededForOneSalad && !isDone()) {
+			wait();
 		}
+		if (isDone()) {
+			return;
+		}
+		System.out.println("adding one onion to the machine");
+		numOfOnions++;
+		notifyAll();
 	}
 
 	// add one tomato into the slicer chamber
-	void addOneTomato() {
-		if (numOfTomatoes < tomatoesNeededForOneSalad) {
-			System.out.println("adding one tomato to the machine");
-			numOfTomatoes++;
+	synchronized void addOnetomato() throws InterruptedException {
+		while (numOfTomatoes >= tomatoesNeededForOneSalad && !isDone()) {
+			wait();
 		}
+		if (isDone()) {
+			return;
+		}
+		System.out.println("adding one tomato to the machine");
+		numOfTomatoes++;
+		notifyAll();
 	}
 	
 	// if there are enough vegetables in the slicer
 	// chamber, make another salad
-	void sliceVegetables() {
-		if ((numOfOnions >= onionsNeededForOneSalad) && (numOfCucumbers >= cucumbersNeededForOneSalad) && (numOfTomatoes >= tomatoesNeededForOneSalad)) {
-			makeNewSalad();
+	synchronized void  sliceVegetables() throws InterruptedException{
+		while ((numOfOnions < onionsNeededForOneSalad
+				|| numOfCucumbers < cucumbersNeededForOneSalad
+				|| numOfTomatoes < tomatoesNeededForOneSalad) && !isDone()) {
+			wait();
 		}
+		if (isDone()) {
+			return;
+		}
+		makeNewSalad();
+		notifyAll();
+
 	}
 
 	private void makeNewSalad() {
