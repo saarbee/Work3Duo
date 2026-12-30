@@ -1,35 +1,33 @@
 package assig3_2;
 import java.util.Random;
 public class GamePlay {
+    private boolean _available_coin = true;
+    private int _counter_rounds = 0;
+    private Random random = new Random();
 
-    boolean coin_available_;
-    int rounds_counter_ = 0;
-
-
-    public void makeCoinAvail(boolean val){
-        coin_available_ = val;
-        if(coin_available_){
+    public synchronized void makeCoinAvail(boolean val) {
+        _available_coin = val;
+        if (val) {
             notifyAll();
         }
     }
 
-
-    public int flipCoin(){
-        while(!coin_available_){
-            try {
-                System.out.println(Thread.currentThread().getName() + "is waiting for coin");
-                Thread.sleep(10);
-            } catch (InterruptedException e) {
-
-               System.out.println(Thread.currentThread().getName() + "is flipping coin");
-                coin_available_ = false;
-                rounds_counter_++;
-                Random rand = new Random();
-                int random = rand.nextInt(2);
-                return random;
-            }
+    public synchronized int flipCoin() throws InterruptedException {
+        while (!_available_coin) {
+            System.out.println(Thread.currentThread().getName() + " is waiting for coin");
+            wait();
         }
-        return 0;
+
+        System.out.println(Thread.currentThread().getName() + " is flipping coin");
+        _available_coin = false;
+        _counter_rounds++;
+        int result = random.nextInt(2);
+        makeCoinAvail(true);
+        return result;
+    }
+
+    public synchronized int getNumOfRounds() {
+        return _counter_rounds;
     }
 }
 

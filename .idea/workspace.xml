@@ -5,9 +5,14 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="fa73466c-1b5b-4509-af7f-4a4d47eb5fa2" name="Changes" comment="Start of project">
-      <change afterPath="$PROJECT_DIR$/src/question4" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/מסגרת זיכרון.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/assig3_3/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/src/assig3_2/Gamer.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/assig3_2/Gamer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/src/assig3_2/Judge.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/assig3_2/Judge.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/src/assig3_2/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/assig3_2/Main.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Work3Duo.iml" beforeDir="false" afterPath="$PROJECT_DIR$/Work3Duo.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Work3Duo/work3.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/assig3_2/GamePlay.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/assig3_2/GamePlay.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -36,40 +41,102 @@
     &quot;accountId&quot;: &quot;88d0558c-bf9f-48a2-8b4e-d5b8b59938ac&quot;
   }
 }</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0" />
+      <entry key="S60" value="1.0" />
+      <entry key="M2" value="1.0" />
+      <entry key="M5" value="1.0" />
+      <entry key="M10" value="1.0" />
+      <entry key="M15" value="1.0" />
+      <entry key="M30" value="1.0" />
+      <entry key="H1" value="1.0" />
+      <entry key="H2" value="1.0" />
+      <entry key="H4" value="1.0" />
+      <entry key="D1" value="1.0" />
+      <entry key="W1" value="1.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.6555985085043515E-9" />
+      <entry key="MS500" value="0.017530366883288823" />
+      <entry key="S2" value="0.36387125722635" />
+      <entry key="S5" value="0.6673890864482122" />
+      <entry key="S10" value="0.8169388511071145" />
+      <entry key="S30" value="0.9348239923808188" />
+      <entry key="S60" value="0.9668629646339851" />
+      <entry key="M2" value="0.9832919020484127" />
+      <entry key="M5" value="0.9932829597620243" />
+      <entry key="M10" value="0.9966358210309443" />
+      <entry key="M15" value="0.9977559546144585" />
+      <entry key="M30" value="0.9988773471324989" />
+      <entry key="H1" value="0.9994385159340713" />
+      <entry key="H2" value="0.9997192185479237" />
+      <entry key="H4" value="0.9998595994178001" />
+      <entry key="D1" value="0.9999765985339378" />
+      <entry key="W1" value="0.9999966568998909" />
+    </decayedShown>
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 3
 }</component>
   <component name="ProjectId" id="3Nh1U5zfAlSkgKCU0MsPBYkCVDr" />
-  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
   <component name="ProjectViewState">
     <option name="autoscrollFromSource" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Main2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.SecondMain.executor&quot;: &quot;Run&quot;,
-    &quot;Application.assig3_3.Main.executor&quot;: &quot;Run&quot;,
-    &quot;Application.assig3_3.Main2.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Application.Main.executor": "Run",
+    "Application.Main2.executor": "Run",
+    "Application.SecondMain.executor": "Run",
+    "Application.assig3_3.Main.executor": "Run",
+    "Application.assig3_3.Main2.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\Saar\IdeaProjects\Work3Duo\src" />
       <recent name="C:\Users\Saar\IdeaProjects\Work3Duo\.idea\src" />
     </key>
+    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="assig3_2" />
+    </key>
   </component>
-  <component name="RunManager" selected="Application.Main">
+  <component name="RunManager" selected="Application.assig3_2.Main">
     <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="assig3_1.Main" />
       <module name="Work3Duo" />
@@ -97,8 +164,22 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="assig3_2.Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="assig3_2.Main" />
+      <module name="Work3Duo" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="assig3_2.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.assig3_2.Main" />
         <item itemvalue="Application.Main" />
         <item itemvalue="Application.Main2" />
         <item itemvalue="Application.SecondMain" />
@@ -140,6 +221,17 @@
     </task>
     <option name="localTasksCounter" value="4" />
     <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Start of project" />
