@@ -5,29 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="fa73466c-1b5b-4509-af7f-4a4d47eb5fa2" name="Changes" comment="Start of project">
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/src/assig3_1/Account.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/src/assig3_1/Main.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/src/assig3_1/Transaction.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/src/assig3_2/GamePlay.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/src/assig3_3/CucumbersThread.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/src/assig3_3/Main2.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/src/assig3_3/OnionThread.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/src/assig3_3/SlicerMachine.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/src/assig3_3/SlicerThread.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/src/assig3_3/TomatoesThread.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/src/work3.pdf" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Work3Duo/Account.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Work3Duo/Main2.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Work3Duo/Transaction.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Work3Duo/assig3_3/CucumbersThread.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Work3Duo/assig3_3/Main.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Work3Duo/assig3_3/OnionThread.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Work3Duo/assig3_3/SlicerMachine.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Work3Duo/assig3_3/SlicerThread.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Work3Duo/assig3_3/TomatoesThread.class" beforeDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/question4" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/מסגרת זיכרון.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -85,6 +65,7 @@
 }</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Saar\IdeaProjects\Work3Duo\src" />
       <recent name="C:\Users\Saar\IdeaProjects\Work3Duo\.idea\src" />
     </key>
   </component>
@@ -149,7 +130,15 @@
       <option name="project" value="LOCAL‎" />
       <updated>1798630335675</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL‎-00003" summary="Start of project">
+      <option name="closed" value="true" />
+      <created>1798633515424</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL‎-00003" />
+      <option name="project" value="LOCAL‎" />
+      <updated>1798633515425</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
